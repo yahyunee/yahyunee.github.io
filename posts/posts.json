@@ -1,5 +1,18 @@
 [
   {
+    "id": "brainlink-2026",
+    "title": "Attended BrainLink X-Lab Day 2026",
+    "date": "2026-11-13",
+    "description": "Spent three days at the 2026 BrainLink X-Lab Day (Nov 11–13), an international forum on brain recording data for language processing and speech decoding, and got to meet people doing brain decoding from all over the world. The program put more weight on breakout sessions than on talks, which I really enjoyed, and the KBRI (Korea Brain Research Institute) tour was fun too. It was also nice to see so many people interested in brain foundation models. My takeaways: what decoding should aim for, and how accurate it needs to be, depends on the person — a patient in the ICU, someone who has lost motor output, and someone whose language is intact but has no way to get it out would each want a different form of decoding, at a different level, with a different accuracy bar. Text as a bridge would mainly work for people with intact language; people with aphasia would need something else. Cross-subject decoding still has a long way to go — brain foundation models could be one approach, and we might benefit from multimodal approaches. And we need to distinguish inner thought from what a person wants to say externally.",
+    "images": [
+      "images/brainlink-2026-1-group.jpg",
+      "images/brainlink-2026-2-discussion.jpg",
+      "images/brainlink-2026-3-kbri-tour.jpg",
+      "images/brainlink-2026-4-poster.jpg",
+      "images/brainlink-2026-5-poster-talk.jpg"
+    ]
+  },
+  {
     "id": "personal-fmri-pilot",
     "title": "I got to see my own brain",
     "date": "2026-09-24",

@@ -109,12 +109,11 @@ body {
 
 /* Hero Section */
 .hero {
-    min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
     background: linear-gradient(135deg, var(--white) 0%, var(--off-white) 100%);
-    padding: 8rem 2rem 4rem;
+    padding: 7rem 2rem 3rem;
     position: relative;
 }
 

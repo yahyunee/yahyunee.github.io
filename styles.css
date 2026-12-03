@@ -113,7 +113,7 @@ body {
     align-items: center;
     justify-content: center;
     background: linear-gradient(135deg, var(--white) 0%, var(--off-white) 100%);
-    padding: 7rem 2rem 3rem;
+    padding: 6rem 2rem 2.5rem;
     position: relative;
 }
 
@@ -271,7 +271,7 @@ body {
 
 /* Sections */
 .section {
-    padding: 6rem 0;
+    padding: 3.5rem 0;
 }
 
 .section-dark {
@@ -281,7 +281,7 @@ body {
 .section-title {
     font-size: 2.5rem;
     text-align: center;
-    margin-bottom: 3rem;
+    margin-bottom: 1.75rem;
     color: var(--burgundy-dark);
     position: relative;
 }
@@ -292,7 +292,7 @@ body {
     width: 80px;
     height: 3px;
     background-color: var(--burgundy-medium);
-    margin: 1rem auto 0;
+    margin: 0.6rem auto 0;
 }
 
 .section-intro {
@@ -300,13 +300,13 @@ body {
     font-size: 1.1rem;
     color: var(--gray-medium);
     max-width: 700px;
-    margin: -1rem auto 3rem;
+    margin: -0.5rem auto 1.75rem;
 }
 
 .subsection-title {
     font-size: 1.8rem;
     color: var(--burgundy-medium);
-    margin: 2rem 0 1.5rem;
+    margin: 1.25rem 0 1rem;
 }
 
 /* About Section */
@@ -324,7 +324,7 @@ body {
 .timeline-item {
     display: flex;
     gap: 1.5rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1.25rem;
     position: relative;
 }
 
@@ -334,7 +334,7 @@ body {
     left: 9px;
     top: 30px;
     width: 2px;
-    height: calc(100% + 2rem);
+    height: calc(100% + 1.25rem);
     background-color: var(--burgundy-accent);
 }
 
@@ -367,14 +367,14 @@ body {
 
 /* Awards */
 .awards {
-    margin-top: 3rem;
+    margin-top: 1.75rem;
 }
 
 .award-item {
     background-color: rgba(107, 31, 58, 0.05);
     border-left: 3px solid var(--burgundy-medium);
-    padding: 1.5rem;
-    margin-bottom: 1.5rem;
+    padding: 1rem 1.25rem;
+    margin-bottom: 0.9rem;
     border-radius: 5px;
 }
 
@@ -643,13 +643,13 @@ body {
 .activities-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 2rem;
-    margin-top: 2rem;
+    gap: 1.5rem;
+    margin-top: 1.25rem;
 }
 
 .activity-card {
     background-color: var(--white);
-    padding: 2rem;
+    padding: 1.4rem;
     border-radius: 8px;
     border: 1px solid rgba(107, 31, 58, 0.2);
 }
@@ -694,13 +694,13 @@ body {
 .contact-grid {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    gap: 1.5rem;
-    margin-top: 2rem;
+    gap: 1.25rem;
+    margin-top: 1.25rem;
 }
 
 .contact-card {
     background-color: rgba(107, 31, 58, 0.03);
-    padding: 2rem;
+    padding: 1.4rem;
     border-radius: 8px;
     text-align: center;
     text-decoration: none;
@@ -736,7 +736,7 @@ a.contact-card:hover {
 .blog-hero {
     background: linear-gradient(135deg, var(--burgundy-dark) 0%, var(--burgundy-medium) 100%);
     color: var(--white);
-    padding: 10rem 2rem 4rem;
+    padding: 7rem 2rem 2.5rem;
     text-align: center;
 }
 
@@ -1057,7 +1057,7 @@ a.contact-card:hover {
     }
 
     .section {
-        padding: 4rem 0;
+        padding: 2.5rem 0;
     }
 }
 

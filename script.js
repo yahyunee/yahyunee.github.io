@@ -230,3 +230,15 @@ createMobileMenu();
 // Console message for developers
 console.log('%c👋 Hello! Thanks for checking out my website!', 'color: #6b1f3a; font-size: 16px; font-weight: bold;');
 console.log('%cInterested in the code? Check out the repository!', 'color: #9d5c71; font-size: 14px;');
+
+// Toggle for older conference entries (Click to expand)
+const confMoreToggle = document.querySelector('.conf-more-toggle');
+const confMoreGrid = document.getElementById('conf-more');
+if (confMoreToggle && confMoreGrid) {
+    confMoreToggle.addEventListener('click', () => {
+        const expanded = confMoreToggle.getAttribute('aria-expanded') === 'true';
+        confMoreToggle.setAttribute('aria-expanded', String(!expanded));
+        confMoreGrid.hidden = expanded;
+        confMoreToggle.firstChild.textContent = expanded ? 'Click to expand ' : 'Click to collapse ';
+    });
+}

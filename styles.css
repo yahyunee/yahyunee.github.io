@@ -1152,6 +1152,39 @@ a.contact-card:hover {
     margin-left: 0;
 }
 
+/* Toggle that reveals older conference entries */
+.conf-more-toggle {
+    display: block;
+    margin: 1.25rem auto 0;
+    padding: 0.45rem 1.1rem;
+    background: none;
+    border: 1px solid rgba(107, 31, 58, 0.3);
+    border-radius: 999px;
+    color: var(--burgundy-medium);
+    font-size: 0.85rem;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.conf-more-toggle:hover {
+    background-color: var(--burgundy-medium);
+    color: var(--white);
+}
+
+.conf-more-toggle i {
+    margin-left: 0.35rem;
+    transition: transform 0.2s ease;
+}
+
+.conf-more-toggle[aria-expanded="true"] i {
+    transform: rotate(180deg);
+}
+
+.conf-grid--more {
+    margin-top: 1.5rem;
+}
+
 @media (max-width: 480px) {
     .conf-grid {
         grid-template-columns: 1fr;

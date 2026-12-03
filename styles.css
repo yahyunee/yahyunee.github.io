@@ -1185,6 +1185,10 @@ a.contact-card:hover {
     margin-top: 1.5rem;
 }
 
+.conf-grid--more[hidden] {
+    display: none;
+}
+
 @media (max-width: 480px) {
     .conf-grid {
         grid-template-columns: 1fr;
